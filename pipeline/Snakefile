@@ -1,0 +1,25 @@
+"""
+Snakemake workflow for generating derived artifacts from GWAS data.
+
+This pipeline processes raw GWAS data and generates derived artifacts
+that are served by the V1 hosted application.
+
+Note: V1 hosted app does NOT depend on users running this pipeline.
+The pipeline is run separately to generate artifacts in dist/v1/.
+"""
+
+# Placeholder workflow
+# TODO: Add actual pipeline rules
+
+rule all:
+    input:
+        "dist/v1/artifacts.json"
+
+rule generate_artifacts:
+    output:
+        "dist/v1/artifacts.json"
+    shell:
+        """
+        echo '{"status": "placeholder"}' > {output}
+        """
+

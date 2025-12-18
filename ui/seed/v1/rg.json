@@ -1,0 +1,14 @@
+{
+  "correlations": [
+    {
+      "disorderId1": "disorder1",
+      "disorderId2": "disorder2",
+      "rg": 0.45,
+      "se": 0.08,
+      "pvalue": 0.0001,
+      "ciLower": 0.29,
+      "ciUpper": 0.61
+    }
+  ]
+}
+

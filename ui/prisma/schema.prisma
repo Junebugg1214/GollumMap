@@ -1,0 +1,93 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // Use SQLite for dev, Postgres for production
+  // Set DATABASE_URL to switch providers:
+  // SQLite: "file:./dev.db"
+  // Postgres: "postgresql://user:password@localhost:5432/dbname"
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/// DatasetVersion stores derived artifacts (not raw GWAS data)
+/// Each version represents a complete set of validated artifacts
+model DatasetVersion {
+  id            String   @id @default(cuid())
+  label         String   // Human-readable version label (e.g., "v1.0.0")
+  createdAt     DateTime  @default(now())
+  isActive      Boolean   @default(false) // Only one version should be active at a time
+
+  // Derived artifacts stored as JSON strings
+  // For SQLite: stored as String (TEXT)
+  // For Postgres: can change to Json type in schema
+  // These are validated using Zod schemas before saving
+  buildManifest String // build_manifest.json (stored as JSON string)
+  sources       String // sources.json
+  methods       String // methods.json
+  disorders     String // disorders.json
+  factors       String // factors.json
+  loadings      String // loadings.json
+  rg            String // rg.json
+  coords        String // coords.json
+  loci          String // loci.json
+
+  @@index([isActive])
+  @@map("dataset_versions")
+}
+
+// NextAuth.js models for authentication
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  emailVerified DateTime?
+  image         String?
+  accounts      Account[]
+  sessions      Session[]
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}

@@ -1,0 +1,24 @@
+{
+  "loci": [
+    {
+      "id": "locus1",
+      "chromosome": "1",
+      "position": 1000000,
+      "start": 995000,
+      "end": 1005000,
+      "rsid": "rs123456",
+      "gene": "GENE1",
+      "pvalue": 0.00001,
+      "beta": 0.15,
+      "se": 0.03,
+      "disorderIds": ["disorder1", "disorder2"]
+    },
+    {
+      "id": "locus2",
+      "chromosome": "2",
+      "position": 2000000,
+      "rsid": "rs789012"
+    }
+  ]
+}
+

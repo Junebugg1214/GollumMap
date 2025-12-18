@@ -1,0 +1,19 @@
+{
+  "disorders": [
+    {
+      "id": "disorder1",
+      "name": "Major Depressive Disorder",
+      "abbreviation": "MDD",
+      "description": "Example disorder description",
+      "icdCodes": ["F32.9"],
+      "dsmCodes": ["296.33"]
+    },
+    {
+      "id": "disorder2",
+      "name": "Bipolar Disorder",
+      "abbreviation": "BD",
+      "icdCodes": ["F31.9"]
+    }
+  ]
+}
+

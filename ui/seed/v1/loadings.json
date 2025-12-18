@@ -1,0 +1,24 @@
+{
+  "loadings": [
+    {
+      "disorderId": "disorder1",
+      "factorId": "factor1",
+      "loading": 0.75,
+      "se": 0.05,
+      "pvalue": 0.001
+    },
+    {
+      "disorderId": "disorder2",
+      "factorId": "factor1",
+      "loading": 0.60,
+      "se": 0.06,
+      "pvalue": 0.01
+    },
+    {
+      "disorderId": "disorder1",
+      "factorId": "factor2",
+      "loading": -0.30
+    }
+  ]
+}
+

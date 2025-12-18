@@ -1,0 +1,10 @@
+# Snakemake configuration
+# Placeholder configuration file
+
+input_dir: "data"
+output_dir: "dist/v1"
+
+# Example configuration (placeholder)
+# gwas_files:
+#   - "data/example.gwas"
+

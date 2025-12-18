@@ -1,0 +1,68 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v2
+        with:
+          version: 8
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+        working-directory: ui
+
+      - name: Generate Prisma Client
+        run: pnpm db:generate
+        working-directory: ui
+        env:
+          DATABASE_URL: 'file:./test.db'
+
+      - name: Run linter
+        run: pnpm lint
+        working-directory: ui
+
+      - name: Run typecheck
+        run: pnpm typecheck
+        working-directory: ui
+
+      - name: Run tests
+        run: pnpm test
+        working-directory: ui
+        env:
+          DATABASE_URL: 'file:./test.db'
+          NEXTAUTH_URL: 'http://localhost:3000'
+          NEXTAUTH_SECRET: 'test-secret-for-ci'
+          SKIP_ENV_VALIDATION: 'true'
+          EMAIL_SERVER: 'smtp://test:test@localhost:587'
+          EMAIL_FROM: 'test@example.com'
+          NEXT_TELEMETRY_DISABLED: '1'
+
+      - name: Build Next.js app
+        run: pnpm build
+        working-directory: ui
+        env:
+          DATABASE_URL: 'file:./test.db'
+          NEXTAUTH_URL: 'http://localhost:3000'
+          NEXTAUTH_SECRET: 'test-secret-for-ci'
+          SKIP_ENV_VALIDATION: 'true'
+          EMAIL_SERVER: 'smtp://test:test@localhost:587'
+          EMAIL_FROM: 'test@example.com'
+          NEXT_TELEMETRY_DISABLED: '1'

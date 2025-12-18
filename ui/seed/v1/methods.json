@@ -1,0 +1,18 @@
+{
+  "methods": [
+    {
+      "id": "method1",
+      "name": "Principal Component Analysis",
+      "description": "PCA method for dimensionality reduction",
+      "parameters": {
+        "nComponents": 10,
+        "scaling": "standard"
+      },
+      "references": [
+        "Reference 1",
+        "Reference 2"
+      ]
+    }
+  ]
+}
+

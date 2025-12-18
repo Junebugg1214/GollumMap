@@ -1,0 +1,62 @@
+# Data directories - never commit raw data
+data/
+**/data/
+pipeline/out/
+**/pipeline/out/
+dist/v1/**/*.tsv
+dist/v1/**/*.csv
+dist/v1/**/*.vcf
+dist/v1/**/*.bcf
+dist/v1/**/*.bam
+dist/v1/**/*.sam
+
+# Raw GWAS inputs
+*.gwas
+*.sumstats
+*.summary_stats
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.log
+
+# Next.js
+.next/
+out/
+build/
+# Note: dist/v1/.gitkeep is tracked, but data files in dist/v1/ are ignored
+
+# Environment variables
+.env
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Snakemake
+.snakemake/
+*.snakemake
+

@@ -1,0 +1,17 @@
+{
+  "factors": [
+    {
+      "id": "factor1",
+      "name": "Factor 1",
+      "description": "First principal component",
+      "varianceExplained": 0.25,
+      "eigenvalue": 2.5
+    },
+    {
+      "id": "factor2",
+      "name": "Factor 2",
+      "varianceExplained": 0.15
+    }
+  ]
+}
+

@@ -1,0 +1,18 @@
+{
+  "coordinates": [
+    {
+      "id": "coord1",
+      "x": 0.5,
+      "y": 0.3,
+      "z": 0.1,
+      "label": "Disorder 1"
+    },
+    {
+      "id": "coord2",
+      "x": 0.7,
+      "y": 0.4,
+      "label": "Disorder 2"
+    }
+  ]
+}
+

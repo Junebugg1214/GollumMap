@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "id": "source1",
+      "name": "Example GWAS Source",
+      "description": "Example source for psychiatric genomic data",
+      "url": "https://example.com/source1",
+      "citation": "Example et al. (2024)",
+      "date": "2024-01-01T00:00:00Z"
+    }
+  ]
+}
+
