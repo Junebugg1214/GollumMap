@@ -39,38 +39,37 @@ export function checkRateLimit(email: string, ip: string): {
   const now = Date.now()
   const resetAt = now + RATE_LIMIT_WINDOW
 
-  // Check email rate limit
+  // Check email rate limit (without incrementing)
   const emailEntry = rateLimitStore.get(emailKey)
-  if (emailEntry) {
-    if (emailEntry.resetAt > now) {
-      if (emailEntry.count >= MAX_REQUESTS_PER_EMAIL) {
-        return {
-          allowed: false,
-          retryAfter: Math.ceil((emailEntry.resetAt - now) / 1000),
-        }
+  if (emailEntry && emailEntry.resetAt > now) {
+    if (emailEntry.count >= MAX_REQUESTS_PER_EMAIL) {
+      return {
+        allowed: false,
+        retryAfter: Math.ceil((emailEntry.resetAt - now) / 1000),
       }
-      emailEntry.count++
-    } else {
-      rateLimitStore.set(emailKey, { count: 1, resetAt })
     }
+  }
+
+  // Check IP rate limit (without incrementing)
+  const ipEntry = rateLimitStore.get(ipKey)
+  if (ipEntry && ipEntry.resetAt > now) {
+    if (ipEntry.count >= MAX_REQUESTS_PER_IP) {
+      return {
+        allowed: false,
+        retryAfter: Math.ceil((ipEntry.resetAt - now) / 1000),
+      }
+    }
+  }
+
+  // Both checks passed - now increment counters
+  if (emailEntry && emailEntry.resetAt > now) {
+    emailEntry.count++
   } else {
     rateLimitStore.set(emailKey, { count: 1, resetAt })
   }
 
-  // Check IP rate limit
-  const ipEntry = rateLimitStore.get(ipKey)
-  if (ipEntry) {
-    if (ipEntry.resetAt > now) {
-      if (ipEntry.count >= MAX_REQUESTS_PER_IP) {
-        return {
-          allowed: false,
-          retryAfter: Math.ceil((ipEntry.resetAt - now) / 1000),
-        }
-      }
-      ipEntry.count++
-    } else {
-      rateLimitStore.set(ipKey, { count: 1, resetAt })
-    }
+  if (ipEntry && ipEntry.resetAt > now) {
+    ipEntry.count++
   } else {
     rateLimitStore.set(ipKey, { count: 1, resetAt })
   }
