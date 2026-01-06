@@ -1,24 +1,73 @@
 {
   "loci": [
     {
-      "id": "locus1",
-      "chromosome": "1",
-      "position": 1000000,
-      "start": 995000,
-      "end": 1005000,
-      "rsid": "rs123456",
-      "gene": "GENE1",
-      "pvalue": 0.00001,
-      "beta": 0.15,
-      "se": 0.03,
-      "disorderIds": ["disorder1", "disorder2"]
+      "id": "locus_1",
+      "chromosome": "6",
+      "position": 28477797,
+      "rsid": "rs3130375",
+      "gene": "MHC",
+      "pvalue": 5e-150,
+      "beta": 0.18,
+      "se": 0.01,
+      "disorderIds": [
+        "scz",
+        "bd"
+      ]
     },
     {
-      "id": "locus2",
-      "chromosome": "2",
-      "position": 2000000,
-      "rsid": "rs789012"
+      "id": "locus_2",
+      "chromosome": "11",
+      "position": 113380751,
+      "rsid": "rs1006737",
+      "gene": "CACNA1C",
+      "pvalue": 3e-22,
+      "beta": 0.12,
+      "se": 0.02,
+      "disorderIds": [
+        "bd",
+        "scz",
+        "mdd"
+      ]
+    },
+    {
+      "id": "locus_3",
+      "chromosome": "3",
+      "position": 52585030,
+      "rsid": "rs4523957",
+      "gene": "ITIH3",
+      "pvalue": 8e-18,
+      "beta": 0.09,
+      "se": 0.015,
+      "disorderIds": [
+        "scz"
+      ]
+    },
+    {
+      "id": "locus_4",
+      "chromosome": "18",
+      "position": 53049569,
+      "rsid": "rs12966547",
+      "gene": "TCF4",
+      "pvalue": 2e-16,
+      "beta": 0.08,
+      "se": 0.014,
+      "disorderIds": [
+        "scz"
+      ]
+    },
+    {
+      "id": "locus_5",
+      "chromosome": "12",
+      "position": 124460167,
+      "rsid": "rs11171739",
+      "gene": "CSMD1",
+      "pvalue": 5e-12,
+      "beta": 0.07,
+      "se": 0.013,
+      "disorderIds": [
+        "adhd",
+        "asd"
+      ]
     }
   ]
 }
-

@@ -1,17 +1,32 @@
 {
   "factors": [
     {
-      "id": "factor1",
-      "name": "Factor 1",
-      "description": "First principal component",
-      "varianceExplained": 0.25,
-      "eigenvalue": 2.5
+      "id": "f1_psychotic",
+      "name": "Psychotic Factor",
+      "description": "Captures shared genetic liability across disorders with psychotic features",
+      "varianceExplained": 0.28,
+      "eigenvalue": 2.8
     },
     {
-      "id": "factor2",
-      "name": "Factor 2",
-      "varianceExplained": 0.15
+      "id": "f2_internalizing",
+      "name": "Internalizing Factor",
+      "description": "Captures shared genetic liability across mood and anxiety disorders",
+      "varianceExplained": 0.24,
+      "eigenvalue": 2.4
+    },
+    {
+      "id": "f3_neurodevelopmental",
+      "name": "Neurodevelopmental Factor",
+      "description": "Captures shared genetic liability across early-onset neurodevelopmental disorders",
+      "varianceExplained": 0.18,
+      "eigenvalue": 1.8
+    },
+    {
+      "id": "f4_compulsive",
+      "name": "Compulsive Factor",
+      "description": "Captures shared genetic liability across compulsive and repetitive behavior disorders",
+      "varianceExplained": 0.14,
+      "eigenvalue": 1.4
     }
   ]
 }
-

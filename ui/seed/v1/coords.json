@@ -1,18 +1,64 @@
 {
   "coordinates": [
     {
-      "id": "coord1",
-      "x": 0.5,
-      "y": 0.3,
-      "z": 0.1,
-      "label": "Disorder 1"
+      "id": "scz",
+      "x": -2.5,
+      "y": 2.0,
+      "label": "SCZ"
     },
     {
-      "id": "coord2",
-      "x": 0.7,
-      "y": 0.4,
-      "label": "Disorder 2"
+      "id": "bd",
+      "x": -1.8,
+      "y": 1.5,
+      "label": "BD"
+    },
+    {
+      "id": "mdd",
+      "x": 1.5,
+      "y": -1.5,
+      "label": "MDD"
+    },
+    {
+      "id": "adhd",
+      "x": 2.0,
+      "y": 1.8,
+      "label": "ADHD"
+    },
+    {
+      "id": "asd",
+      "x": 2.5,
+      "y": 2.5,
+      "label": "ASD"
+    },
+    {
+      "id": "an",
+      "x": 0.0,
+      "y": -1.5,
+      "label": "AN"
+    },
+    {
+      "id": "ocd",
+      "x": 0.5,
+      "y": -0.8,
+      "label": "OCD"
+    },
+    {
+      "id": "ts",
+      "x": 1.5,
+      "y": 2.2,
+      "label": "TS"
+    },
+    {
+      "id": "ptsd",
+      "x": 1.8,
+      "y": -1.2,
+      "label": "PTSD"
+    },
+    {
+      "id": "anx",
+      "x": 2.0,
+      "y": -2.0,
+      "label": "ANX"
     }
   ]
 }
-

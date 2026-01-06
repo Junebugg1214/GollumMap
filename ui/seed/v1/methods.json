@@ -1,18 +1,41 @@
 {
   "methods": [
     {
-      "id": "method1",
-      "name": "Principal Component Analysis",
-      "description": "PCA method for dimensionality reduction",
+      "id": "ldsc",
+      "name": "Linkage Disequilibrium Score Regression (LDSC)",
+      "description": "Method for estimating genetic correlation from GWAS summary statistics",
       "parameters": {
-        "nComponents": 10,
-        "scaling": "standard"
+        "reference_panel": "1000 Genomes European",
+        "population": "European ancestry"
       },
       "references": [
-        "Reference 1",
-        "Reference 2"
+        "Bulik-Sullivan et al. (2015). Nature Genetics"
+      ]
+    },
+    {
+      "id": "genomic_sem",
+      "name": "Genomic Structural Equation Modeling",
+      "description": "Multivariate method for analyzing joint genetic architecture of complex traits",
+      "parameters": {
+        "model": "Exploratory factor analysis",
+        "n_factors": 4
+      },
+      "references": [
+        "Grotzinger et al. (2019). Nature Human Behaviour"
+      ]
+    },
+    {
+      "id": "gwas_meta",
+      "name": "GWAS Meta-Analysis",
+      "description": "Genome-wide association meta-analysis across multiple cohorts",
+      "parameters": {
+        "software": "METAL",
+        "correction": "Genomic control",
+        "significance_threshold": 5e-08
+      },
+      "references": [
+        "Willer et al. (2010). Bioinformatics"
       ]
     }
   ]
 }
-

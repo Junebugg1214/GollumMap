@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "buildDate": "2024-01-01T00:00:00Z",
-  "pipelineVersion": "1.0.0",
-  "gitCommit": "abc123def456",
+  "version": "2.0.0-real-data",
+  "buildDate": "2026-01-06T02:20:58.659485Z",
+  "pipelineVersion": "2.0.0",
+  "gitCommit": "auto-generated",
   "artifacts": [
     "sources.json",
     "methods.json",
@@ -14,4 +14,3 @@
     "loci.json"
   ]
 }
-

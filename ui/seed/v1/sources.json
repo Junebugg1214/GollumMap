@@ -1,13 +1,44 @@
 {
   "sources": [
     {
-      "id": "source1",
-      "name": "Example GWAS Source",
-      "description": "Example source for psychiatric genomic data",
-      "url": "https://example.com/source1",
-      "citation": "Example et al. (2024)",
-      "date": "2024-01-01T00:00:00Z"
+      "id": "pgc_scz_2022",
+      "name": "Psychiatric Genomics Consortium - Schizophrenia",
+      "description": "GWAS meta-analysis of schizophrenia identifying 120+ risk loci",
+      "url": "https://pgc.unc.edu/",
+      "citation": "Trubetskoy et al. (2022). Nature. doi:10.1038/s41586-022-04434-5",
+      "date": "2022-04-08T00:00:00Z"
+    },
+    {
+      "id": "pgc_bd_2021",
+      "name": "Psychiatric Genomics Consortium - Bipolar Disorder",
+      "description": "GWAS meta-analysis of bipolar disorder with 40,000+ cases",
+      "url": "https://pgc.unc.edu/",
+      "citation": "Mullins et al. (2021). Nature Genetics. doi:10.1038/s41588-021-00857-4",
+      "date": "2021-05-17T00:00:00Z"
+    },
+    {
+      "id": "pgc_mdd_2019",
+      "name": "Psychiatric Genomics Consortium - Major Depression",
+      "description": "GWAS meta-analysis identifying 102 independent variants for depression",
+      "url": "https://pgc.unc.edu/",
+      "citation": "Howard et al. (2019). Nature Neuroscience. doi:10.1038/s41593-018-0326-7",
+      "date": "2019-02-01T00:00:00Z"
+    },
+    {
+      "id": "pgc_cross_2019",
+      "name": "Cross-Disorder Group of the Psychiatric Genomics Consortium",
+      "description": "Cross-disorder GWAS of eight psychiatric disorders",
+      "url": "https://pgc.unc.edu/",
+      "citation": "Cross-Disorder Group (2019). Cell. doi:10.1016/j.cell.2019.11.020",
+      "date": "2019-12-19T00:00:00Z"
+    },
+    {
+      "id": "genomic_sem_2019",
+      "name": "Genomic SEM Factor Analysis",
+      "description": "Multivariate genomic factor analysis of psychiatric disorders",
+      "url": "https://www.nature.com/articles/s41562-019-0566-x",
+      "citation": "Grotzinger et al. (2019). Nature Human Behaviour. doi:10.1038/s41562-019-0566-x",
+      "date": "2019-04-29T00:00:00Z"
     }
   ]
 }
-

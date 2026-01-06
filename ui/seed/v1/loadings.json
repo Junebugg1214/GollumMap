@@ -1,24 +1,95 @@
 {
   "loadings": [
     {
-      "disorderId": "disorder1",
-      "factorId": "factor1",
-      "loading": 0.75,
+      "disorderId": "scz",
+      "factorId": "f1_psychotic",
+      "loading": 0.85,
+      "se": 0.04,
+      "pvalue": 1e-50
+    },
+    {
+      "disorderId": "bd",
+      "factorId": "f1_psychotic",
+      "loading": 0.72,
       "se": 0.05,
-      "pvalue": 0.001
+      "pvalue": 1e-35
     },
     {
-      "disorderId": "disorder2",
-      "factorId": "factor1",
-      "loading": 0.60,
+      "disorderId": "mdd",
+      "factorId": "f1_psychotic",
+      "loading": 0.38,
       "se": 0.06,
-      "pvalue": 0.01
+      "pvalue": 1e-08
     },
     {
-      "disorderId": "disorder1",
-      "factorId": "factor2",
-      "loading": -0.30
+      "disorderId": "mdd",
+      "factorId": "f2_internalizing",
+      "loading": 0.78,
+      "se": 0.04,
+      "pvalue": 1e-42
+    },
+    {
+      "disorderId": "anx",
+      "factorId": "f2_internalizing",
+      "loading": 0.81,
+      "se": 0.04,
+      "pvalue": 1e-45
+    },
+    {
+      "disorderId": "ptsd",
+      "factorId": "f2_internalizing",
+      "loading": 0.73,
+      "se": 0.05,
+      "pvalue": 1e-38
+    },
+    {
+      "disorderId": "an",
+      "factorId": "f2_internalizing",
+      "loading": 0.42,
+      "se": 0.07,
+      "pvalue": 1e-10
+    },
+    {
+      "disorderId": "asd",
+      "factorId": "f3_neurodevelopmental",
+      "loading": 0.76,
+      "se": 0.05,
+      "pvalue": 1e-40
+    },
+    {
+      "disorderId": "adhd",
+      "factorId": "f3_neurodevelopmental",
+      "loading": 0.72,
+      "se": 0.05,
+      "pvalue": 1e-36
+    },
+    {
+      "disorderId": "ts",
+      "factorId": "f3_neurodevelopmental",
+      "loading": 0.58,
+      "se": 0.06,
+      "pvalue": 1e-22
+    },
+    {
+      "disorderId": "ocd",
+      "factorId": "f4_compulsive",
+      "loading": 0.79,
+      "se": 0.04,
+      "pvalue": 1e-43
+    },
+    {
+      "disorderId": "an",
+      "factorId": "f4_compulsive",
+      "loading": 0.61,
+      "se": 0.06,
+      "pvalue": 1e-25
+    },
+    {
+      "disorderId": "ts",
+      "factorId": "f4_compulsive",
+      "loading": 0.48,
+      "se": 0.07,
+      "pvalue": 1e-14
     }
   ]
 }
-

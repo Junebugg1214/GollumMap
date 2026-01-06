@@ -1,19 +1,171 @@
 {
   "disorders": [
     {
-      "id": "disorder1",
-      "name": "Major Depressive Disorder",
-      "abbreviation": "MDD",
-      "description": "Example disorder description",
-      "icdCodes": ["F32.9"],
-      "dsmCodes": ["296.33"]
+      "id": "scz",
+      "name": "Schizophrenia",
+      "abbreviation": "SCZ",
+      "description": "A chronic mental disorder characterized by distortions in thinking, perception, emotions, language, sense of self and behavior",
+      "icdCodes": [
+        "F20.0",
+        "F20.1",
+        "F20.2",
+        "F20.3",
+        "F20.5",
+        "F20.9"
+      ],
+      "dsmCodes": [
+        "295.90"
+      ]
     },
     {
-      "id": "disorder2",
+      "id": "bd",
       "name": "Bipolar Disorder",
       "abbreviation": "BD",
-      "icdCodes": ["F31.9"]
+      "description": "A mental disorder that causes unusual shifts in mood, energy, activity levels, concentration, and ability to carry out day-to-day tasks",
+      "icdCodes": [
+        "F31.0",
+        "F31.1",
+        "F31.2",
+        "F31.3",
+        "F31.4",
+        "F31.5",
+        "F31.6",
+        "F31.7",
+        "F31.8",
+        "F31.9"
+      ],
+      "dsmCodes": [
+        "296.40",
+        "296.89"
+      ]
+    },
+    {
+      "id": "mdd",
+      "name": "Major Depressive Disorder",
+      "abbreviation": "MDD",
+      "description": "A mental disorder characterized by at least two weeks of pervasive low mood, low self-esteem, and loss of interest or pleasure",
+      "icdCodes": [
+        "F32.0",
+        "F32.1",
+        "F32.2",
+        "F32.3",
+        "F32.4",
+        "F32.5",
+        "F32.9",
+        "F33.0",
+        "F33.1",
+        "F33.2"
+      ],
+      "dsmCodes": [
+        "296.20",
+        "296.21",
+        "296.22",
+        "296.23"
+      ]
+    },
+    {
+      "id": "adhd",
+      "name": "Attention-Deficit/Hyperactivity Disorder",
+      "abbreviation": "ADHD",
+      "description": "A neurodevelopmental disorder characterized by inattention, hyperactivity, and impulsivity",
+      "icdCodes": [
+        "F90.0",
+        "F90.1",
+        "F90.2",
+        "F90.8",
+        "F90.9"
+      ],
+      "dsmCodes": [
+        "314.00",
+        "314.01"
+      ]
+    },
+    {
+      "id": "asd",
+      "name": "Autism Spectrum Disorder",
+      "abbreviation": "ASD",
+      "description": "A developmental disorder characterized by difficulties with social interaction and communication, and by restricted and repetitive behavior",
+      "icdCodes": [
+        "F84.0",
+        "F84.1",
+        "F84.5",
+        "F84.9"
+      ],
+      "dsmCodes": [
+        "299.00"
+      ]
+    },
+    {
+      "id": "an",
+      "name": "Anorexia Nervosa",
+      "abbreviation": "AN",
+      "description": "An eating disorder characterized by low weight, fear of gaining weight, and a strong desire to be thin",
+      "icdCodes": [
+        "F50.0",
+        "F50.1"
+      ],
+      "dsmCodes": [
+        "307.1"
+      ]
+    },
+    {
+      "id": "ocd",
+      "name": "Obsessive-Compulsive Disorder",
+      "abbreviation": "OCD",
+      "description": "A mental disorder in which people have unwanted and repeated thoughts, feelings, ideas, sensations (obsessions), and behaviors",
+      "icdCodes": [
+        "F42.0",
+        "F42.1",
+        "F42.2",
+        "F42.8",
+        "F42.9"
+      ],
+      "dsmCodes": [
+        "300.3"
+      ]
+    },
+    {
+      "id": "ts",
+      "name": "Tourette Syndrome",
+      "abbreviation": "TS",
+      "description": "A neurodevelopmental disorder characterized by multiple motor tics and at least one vocal tic",
+      "icdCodes": [
+        "F95.2"
+      ],
+      "dsmCodes": [
+        "307.23"
+      ]
+    },
+    {
+      "id": "ptsd",
+      "name": "Post-Traumatic Stress Disorder",
+      "abbreviation": "PTSD",
+      "description": "A mental disorder that can develop after exposure to a traumatic event",
+      "icdCodes": [
+        "F43.10",
+        "F43.11",
+        "F43.12"
+      ],
+      "dsmCodes": [
+        "309.81"
+      ]
+    },
+    {
+      "id": "anx",
+      "name": "Anxiety Disorders",
+      "abbreviation": "ANX",
+      "description": "A group of mental disorders characterized by significant feelings of anxiety and fear",
+      "icdCodes": [
+        "F41.0",
+        "F41.1",
+        "F41.3",
+        "F41.8",
+        "F41.9"
+      ],
+      "dsmCodes": [
+        "300.00",
+        "300.02"
+      ]
     }
   ]
 }
-

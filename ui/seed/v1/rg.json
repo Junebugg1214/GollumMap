@@ -1,14 +1,409 @@
 {
   "correlations": [
     {
-      "disorderId1": "disorder1",
-      "disorderId2": "disorder2",
+      "disorderId1": "scz",
+      "disorderId2": "bd",
+      "rg": 0.68,
+      "se": 0.098,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.488,
+      "ciUpper": 0.872
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "mdd",
+      "rg": 0.43,
+      "se": 0.073,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.287,
+      "ciUpper": 0.573
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "adhd",
+      "rg": 0.18,
+      "se": 0.048,
+      "pvalue": 0.05,
+      "ciLower": 0.086,
+      "ciUpper": 0.274
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "asd",
+      "rg": 0.21,
+      "se": 0.051,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.11,
+      "ciUpper": 0.31
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "an",
+      "rg": -0.15,
+      "se": 0.045,
+      "pvalue": 0.05,
+      "ciLower": -0.238,
+      "ciUpper": -0.062
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "ocd",
+      "rg": 0.33,
+      "se": 0.063,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.207,
+      "ciUpper": 0.453
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "ts",
+      "rg": 0.12,
+      "se": 0.042,
+      "pvalue": 0.05,
+      "ciLower": 0.038,
+      "ciUpper": 0.202
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "ptsd",
+      "rg": 0.35,
+      "se": 0.065,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.223,
+      "ciUpper": 0.477
+    },
+    {
+      "disorderId1": "scz",
+      "disorderId2": "anx",
+      "rg": 0.38,
+      "se": 0.068,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.247,
+      "ciUpper": 0.513
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "mdd",
+      "rg": 0.47,
+      "se": 0.077,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.319,
+      "ciUpper": 0.621
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "adhd",
+      "rg": 0.15,
+      "se": 0.045,
+      "pvalue": 0.05,
+      "ciLower": 0.062,
+      "ciUpper": 0.238
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "asd",
+      "rg": 0.14,
+      "se": 0.044,
+      "pvalue": 0.05,
+      "ciLower": 0.054,
+      "ciUpper": 0.226
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "an",
+      "rg": -0.08,
+      "se": 0.038,
+      "pvalue": 0.05,
+      "ciLower": -0.154,
+      "ciUpper": -0.006
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "ocd",
+      "rg": 0.26,
+      "se": 0.056,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.15,
+      "ciUpper": 0.37
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "ts",
+      "rg": 0.09,
+      "se": 0.039,
+      "pvalue": 0.05,
+      "ciLower": 0.014,
+      "ciUpper": 0.166
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "ptsd",
+      "rg": 0.32,
+      "se": 0.062,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.198,
+      "ciUpper": 0.442
+    },
+    {
+      "disorderId1": "bd",
+      "disorderId2": "anx",
+      "rg": 0.34,
+      "se": 0.064,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.215,
+      "ciUpper": 0.465
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "adhd",
       "rg": 0.45,
-      "se": 0.08,
-      "pvalue": 0.0001,
-      "ciLower": 0.29,
-      "ciUpper": 0.61
+      "se": 0.075,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.303,
+      "ciUpper": 0.597
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "asd",
+      "rg": 0.08,
+      "se": 0.038,
+      "pvalue": 0.05,
+      "ciLower": 0.006,
+      "ciUpper": 0.154
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "an",
+      "rg": 0.23,
+      "se": 0.053,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.126,
+      "ciUpper": 0.334
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "ocd",
+      "rg": 0.41,
+      "se": 0.071,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.271,
+      "ciUpper": 0.549
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "ts",
+      "rg": 0.07,
+      "se": 0.037,
+      "pvalue": 0.05,
+      "ciLower": -0.003,
+      "ciUpper": 0.143
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "ptsd",
+      "rg": 0.62,
+      "se": 0.092,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.44,
+      "ciUpper": 0.8
+    },
+    {
+      "disorderId1": "mdd",
+      "disorderId2": "anx",
+      "rg": 0.72,
+      "se": 0.102,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.52,
+      "ciUpper": 0.92
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "asd",
+      "rg": 0.36,
+      "se": 0.066,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.231,
+      "ciUpper": 0.489
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "an",
+      "rg": -0.18,
+      "se": 0.048,
+      "pvalue": 0.05,
+      "ciLower": -0.274,
+      "ciUpper": -0.086
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "ocd",
+      "rg": 0.38,
+      "se": 0.068,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.247,
+      "ciUpper": 0.513
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "ts",
+      "rg": 0.41,
+      "se": 0.071,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.271,
+      "ciUpper": 0.549
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "ptsd",
+      "rg": 0.43,
+      "se": 0.073,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.287,
+      "ciUpper": 0.573
+    },
+    {
+      "disorderId1": "adhd",
+      "disorderId2": "anx",
+      "rg": 0.48,
+      "se": 0.078,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.327,
+      "ciUpper": 0.633
+    },
+    {
+      "disorderId1": "asd",
+      "disorderId2": "an",
+      "rg": 0.11,
+      "se": 0.041,
+      "pvalue": 0.05,
+      "ciLower": 0.03,
+      "ciUpper": 0.19
+    },
+    {
+      "disorderId1": "asd",
+      "disorderId2": "ocd",
+      "rg": 0.28,
+      "se": 0.058,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.166,
+      "ciUpper": 0.394
+    },
+    {
+      "disorderId1": "asd",
+      "disorderId2": "ts",
+      "rg": 0.34,
+      "se": 0.064,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.215,
+      "ciUpper": 0.465
+    },
+    {
+      "disorderId1": "asd",
+      "disorderId2": "ptsd",
+      "rg": 0.14,
+      "se": 0.044,
+      "pvalue": 0.05,
+      "ciLower": 0.054,
+      "ciUpper": 0.226
+    },
+    {
+      "disorderId1": "asd",
+      "disorderId2": "anx",
+      "rg": 0.17,
+      "se": 0.047,
+      "pvalue": 0.05,
+      "ciLower": 0.078,
+      "ciUpper": 0.262
+    },
+    {
+      "disorderId1": "an",
+      "disorderId2": "ocd",
+      "rg": 0.52,
+      "se": 0.082,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.359,
+      "ciUpper": 0.681
+    },
+    {
+      "disorderId1": "an",
+      "disorderId2": "ts",
+      "rg": 0.03,
+      "se": 0.033,
+      "pvalue": 0.05,
+      "ciLower": -0.035,
+      "ciUpper": 0.095
+    },
+    {
+      "disorderId1": "an",
+      "disorderId2": "ptsd",
+      "rg": 0.28,
+      "se": 0.058,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.166,
+      "ciUpper": 0.394
+    },
+    {
+      "disorderId1": "an",
+      "disorderId2": "anx",
+      "rg": 0.38,
+      "se": 0.068,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.247,
+      "ciUpper": 0.513
+    },
+    {
+      "disorderId1": "ocd",
+      "disorderId2": "ts",
+      "rg": 0.42,
+      "se": 0.072,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.279,
+      "ciUpper": 0.561
+    },
+    {
+      "disorderId1": "ocd",
+      "disorderId2": "ptsd",
+      "rg": 0.46,
+      "se": 0.076,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.311,
+      "ciUpper": 0.609
+    },
+    {
+      "disorderId1": "ocd",
+      "disorderId2": "anx",
+      "rg": 0.54,
+      "se": 0.084,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.375,
+      "ciUpper": 0.705
+    },
+    {
+      "disorderId1": "ts",
+      "disorderId2": "ptsd",
+      "rg": 0.11,
+      "se": 0.041,
+      "pvalue": 0.05,
+      "ciLower": 0.03,
+      "ciUpper": 0.19
+    },
+    {
+      "disorderId1": "ts",
+      "disorderId2": "anx",
+      "rg": 0.13,
+      "se": 0.043,
+      "pvalue": 0.05,
+      "ciLower": 0.046,
+      "ciUpper": 0.214
+    },
+    {
+      "disorderId1": "ptsd",
+      "disorderId2": "anx",
+      "rg": 0.68,
+      "se": 0.098,
+      "pvalue": 0.00019999999999997797,
+      "ciLower": 0.488,
+      "ciUpper": 0.872
     }
   ]
 }
-
