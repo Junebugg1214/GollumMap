@@ -6,14 +6,21 @@ This project is a pnpm monorepo with the Next.js application in the `ui/` subdir
 
 ### 1. Configure Vercel Project Settings
 
-In your Vercel project settings (https://vercel.com/junebugg1214s-projects/gollum/settings):
+**⚠️ CRITICAL STEP - Set Root Directory:**
+
+Go to: https://vercel.com/junebugg1214s-projects/gollum/settings/general
+
+1. Scroll to **"Root Directory"** section
+2. Click **"Edit"**
+3. Enter: **`ui`**
+4. Click **"Save"**
 
 **Build & Development Settings:**
-- Framework Preset: **Next.js**
-- Root Directory: Leave as default (`.`) - the `vercel.json` handles the subdirectory
-- Build Command: Automatically detected from `vercel.json`
-- Output Directory: Automatically detected from `vercel.json`
-- Install Command: Automatically detected from `vercel.json`
+
+After setting the Root Directory, Vercel will automatically detect Next.js. You can optionally override:
+- Build Command: `pnpm db:generate && pnpm build`
+- Install Command: `pnpm install --frozen-lockfile`
+- Output Directory: `.next` (default)
 
 ### 2. Required Environment Variables
 
